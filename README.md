@@ -24,3 +24,9 @@ A clean, professional CRUD app built with Express, MySQL, and EJS.
 ## Scripts
 - `npm start` Run in production mode
 - `npm run dev` Run with nodemon
+
+## Preview
+![alt-img](homepage.png)
+![alt-img](management.png)
+![alt-img](createnewuser.png)
+![alt-image](edit.png)

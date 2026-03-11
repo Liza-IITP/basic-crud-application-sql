@@ -21,16 +21,6 @@ A clean, professional CRUD app built with Express, MySQL, and EJS.
 4. Run the app:
    - `npm run dev`
 
-## Database Schema
-```sql
-CREATE TABLE users (
-  id VARCHAR(36) PRIMARY KEY,
-  username VARCHAR(100) NOT NULL,
-  email VARCHAR(150) NOT NULL,
-  password VARCHAR(100) NOT NULL
-);
-```
-
 ## Scripts
 - `npm start` Run in production mode
 - `npm run dev` Run with nodemon
